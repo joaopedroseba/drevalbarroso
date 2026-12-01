@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Facetas em Resina | Barroso Clínica Odontológica</title>
+<meta name="description" content="Facetas em resina com o Dr. Eval Barroso. Sorriso novo em poucas sessões, sem desgastar seus dentes. Faça o teste de 30 segundos e agende sua avaliação pelo WhatsApp.">
+<meta name="theme-color" content="#0A1440">
+<meta property="og:title" content="Facetas em Resina | Dr. Eval Barroso">
+<meta property="og:description" content="Sorriso novo em poucas sessões, sem desgastar seus dentes. Faça o teste e agende sua avaliação.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/resultado-1.jpg">
+<link rel="icon" type="image/png" href="img/logo-simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum-950:#060B26;
+    --plum-900:#0A1440;
+    --plum-800:#122060;
+    --plum-700:#1C2F80;
+    --hot:#1166EE;
+    --hot-deep:#0B4FC4;
+    --blush:#BFE6FF;
+    --blush-soft:#EEF7FF;
+    --porcelain:#F7FAFF;
+    --ink:#0A1440;
+    --ink-soft:#4A5578;
+    --lilac:#9FB6E6;
+    --gold:#FFD45C;
+    --sky:#6EC1FF;
+    --line-dark:rgba(191,230,255,.14);
+    --line-light:rgba(10,20,64,.1);
+    --radius:22px;
+    --display:'Gloock',Georgia,serif;
+    --sans:'Outfit',-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--sans);background:var(--porcelain);color:var(--ink);
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  img,svg{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  .proof-item b,.doc-stats b,.step::before,.av,.shade{font-family:var(--sans)!important;font-weight:700!important;letter-spacing:-.02em}
+  .display{font-family:var(--display);font-weight:400;letter-spacing:-.01em}
+  .hl{
+    position:relative;display:inline-block;color:var(--hot);white-space:nowrap;
+  }
+  .hl-under::after{
+    content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height:.16em;
+    background:var(--hot);opacity:.28;border-radius:99px;z-index:-1;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--hot);margin-bottom:16px;
+  }
+  .kicker i{width:8px;height:8px;border-radius:50%;background:currentColor;display:block}
+  h2{font-family:var(--display);font-weight:400;font-size:clamp(32px,5.2vw,54px);line-height:1.06;letter-spacing:-.015em;margin-bottom:16px}
+  .lead{font-size:clamp(16px,2vw,18.5px);color:var(--ink-soft);max-width:600px}
+  section{padding:88px 0;overflow-x:clip}
+  html,body{overflow-x:clip}
+
+  /* ---------- Botões ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:56px;padding:0 30px;border-radius:999px;border:0;cursor:pointer;
+    font-weight:600;font-size:16.5px;letter-spacing:.01em;
+    transition:transform .18s ease,background .2s,box-shadow .2s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-hot{background:var(--hot);color:#fff;box-shadow:0 14px 34px -10px rgba(17,102,238,.6)}
+  .btn-hot:hover{background:var(--hot-deep);transform:translateY(-2px)}
+  .btn-hot:active{transform:scale(.97)}
+  .btn-pulse{position:relative;isolation:isolate}
+  .btn-pulse::before{
+    content:"";position:absolute;inset:0;border-radius:inherit;background:var(--hot);z-index:-1;
+    animation:pulse 2.2s ease-out infinite;
+  }
+  @keyframes pulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.18,1.45);opacity:0}}
+  .btn-line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+  .btn-line:hover{background:rgba(255,255,255,.08)}
+  .btn-wa{background:#25D366;color:#0B2414}
+  .btn-wa:hover{background:#1FBE5B}
+  .btn-block{width:100%}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+  /* ---------- Faixa topo ---------- */
+  .topbar{
+    background:var(--hot);color:#fff;text-align:center;
+    font-size:13.5px;font-weight:500;padding:10px 16px;line-height:1.35;
+  }
+  .topbar strong{font-weight:700}
+  .topbar .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;margin-right:8px;vertical-align:1px;animation:blink 1.4s infinite}
+  @keyframes blink{50%{opacity:.25}}
+
+  /* ---------- Nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:40;
+    background:rgba(10,20,64,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line-dark);color:#fff;
+  }
+  .nav-in{height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img{width:auto;height:38px}
+  .brand span{display:flex;flex-direction:column;line-height:1.1}
+  .brand b{font-family:var(--display);font-weight:400;font-size:20px}
+  .brand small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--blush);opacity:.8}
+  .nav .btn{min-height:44px;padding:0 20px;font-size:14.5px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;padding:56px 0 72px;
+    background:
+      radial-gradient(520px 420px at 88% 18%, rgba(17,102,238,.45), transparent 65%),
+      radial-gradient(560px 420px at 0% 100%, rgba(110,193,255,.16), transparent 60%),
+      var(--plum-900);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(40px,7.4vw,84px);line-height:.98;letter-spacing:-.025em;margin-bottom:22px;
+  }
+  .hero h1 .hl,.cases .hl,.quiz-sec .hl,.final .hl{color:var(--sky)}
+  .hero .kicker,.cases .kicker{color:var(--sky)}
+  .step.hot::before{color:var(--sky)!important}
+  .hero-sub{font-size:clamp(17px,2.1vw,20px);color:rgba(232,242,255,.82);max-width:520px;margin-bottom:30px;font-weight:300}
+  .hero-sub b{color:#fff;font-weight:600}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+  .chips li{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:14px;padding:8px 14px;border-radius:999px;
+    background:rgba(255,255,255,.07);border:1px solid var(--line-dark);
+  }
+  .chips svg{width:16px;height:16px;color:var(--gold)}
+
+  /* simulador */
+  .sim{
+    position:relative;background:linear-gradient(160deg,#E6F5FF,#BFE6FF);
+    border-radius:30px;padding:26px 22px 24px;color:var(--ink);
+    box-shadow:0 40px 80px -30px rgba(0,0,0,.6);
+  }
+  .sim-tag{
+    position:absolute;top:-14px;left:22px;
+    background:var(--gold);color:var(--ink);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:6px 14px;border-radius:999px;
+  }
+  .sim-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+  .sim-head p{font-size:14px;font-weight:600;color:var(--ink-soft)}
+  .shade{font-family:var(--display);font-size:28px;line-height:1;color:var(--hot-deep);min-width:3.2ch;text-align:right}
+  .smile{width:100%;height:auto;margin:4px 0 8px;overflow:visible}
+  .sparkle{transform-box:fill-box;transform-origin:center;transition:opacity .3s}
+  .range{
+    -webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer;touch-action:pan-y;
+  }
+  .range::-webkit-slider-runnable-track{height:12px;border-radius:99px;background:linear-gradient(90deg,#D9B56A,#F3E6C4 45%,#fff)}
+  .range::-moz-range-track{height:12px;border-radius:99px;background:linear-gradient(90deg,#D9B56A,#F3E6C4 45%,#fff)}
+  .range::-webkit-slider-thumb{
+    -webkit-appearance:none;width:40px;height:40px;margin-top:-14px;border-radius:50%;
+    background:var(--hot);border:4px solid #fff;box-shadow:0 6px 18px rgba(11,79,196,.5);
+  }
+  .range::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:var(--hot);border:4px solid #fff;box-shadow:0 6px 18px rgba(11,79,196,.5)}
+  .sim-scale{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--ink-soft);margin-top:2px}
+  .sim-note{font-size:12.5px;color:var(--ink-soft);margin-top:12px;opacity:.85}
+
+  /* ---------- Prova rápida ---------- */
+  .proof{background:var(--plum-950);color:#fff;border-top:1px solid var(--line-dark)}
+  .proof-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+  .proof-item{padding:26px 16px;text-align:center;border-left:1px solid var(--line-dark)}
+  .proof-item:first-child{border-left:0}
+  .proof-item b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.05;color:var(--blush)}
+  .proof-item > span{display:block;font-size:14px;color:rgba(232,242,255,.7)}
+
+  /* ---------- Dores ---------- */
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
+  .pain{
+    display:flex;align-items:center;gap:14px;text-align:left;
+    min-height:72px;padding:16px 18px;border-radius:18px;cursor:pointer;
+    background:#fff;border:1.5px solid var(--line-light);
+    font-size:16px;font-weight:500;color:var(--ink);
+    transition:border-color .2s,background .2s,transform .15s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .pain:active{transform:scale(.98)}
+  .pain .box{
+    flex:none;width:28px;height:28px;border-radius:9px;border:2px solid var(--lilac);
+    display:flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s;
+  }
+  .pain .box svg{width:16px;height:16px;color:#fff;opacity:0;transform:scale(.5);transition:all .2s}
+  .pain[aria-pressed="true"]{border-color:var(--hot);background:var(--blush-soft)}
+  .pain[aria-pressed="true"] .box{background:var(--hot);border-color:var(--hot)}
+  .pain[aria-pressed="true"] .box svg{opacity:1;transform:none}
+  .pain-result{
+    margin-top:24px;padding:22px 24px;border-radius:var(--radius);
+    background:var(--plum-900);color:#fff;
+    display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  }
+  .pain-result p{font-size:17px;max-width:620px}
+  .pain-result b{color:var(--blush)}
+
+  /* ---------- Antes/depois ---------- */
+  .cases{background:var(--plum-900);color:#fff}
+  .cases .lead{color:rgba(232,242,255,.75)}
+  .cases-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;margin-top:12px}
+  .ba{border-radius:var(--radius);overflow:hidden;background:var(--plum-800);border:1px solid var(--line-dark)}
+  .ba-stage{position:relative;aspect-ratio:4/3;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize}
+  .ba-side{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .ba-after{clip-path:inset(0 0 0 50%)}
+  .ba-side img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+  .gallery figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--plum-800)}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .gallery figure:hover img{transform:scale(1.04)}
+  .gallery figcaption{
+    position:absolute;left:10px;bottom:10px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    padding:6px 11px;border-radius:999px;background:rgba(6,11,38,.72);color:#fff;
+  }
+  .gallery .g-cta{
+    display:flex;flex-direction:column;justify-content:center;gap:14px;padding:22px;aspect-ratio:auto;
+    background:linear-gradient(150deg,var(--hot),var(--plum-700));
+  }
+  .g-cta p{font-family:var(--display);font-size:clamp(24px,2.6vw,30px);line-height:1.12;color:#fff}
+  .g-cta .btn{background:#fff;color:var(--ink);min-height:50px}
+  .ba-lbl{
+    position:absolute;top:14px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    padding:7px 13px;border-radius:999px;background:rgba(6,11,38,.72);color:#fff;
+  }
+  .ba-lbl.l{left:14px}.ba-lbl.r{right:14px;background:var(--hot)}
+  .ba-handle{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+  .ba-knob{
+    position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;
+    background:#fff;box-shadow:0 10px 26px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;color:var(--hot);
+  }
+  .ba-knob svg{width:26px;height:26px}
+  .ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+  .ba-cap{padding:14px 18px;font-size:13px;color:rgba(232,242,255,.65);border-top:1px solid var(--line-dark)}
+  .wins{list-style:none;display:grid;gap:14px;margin-top:26px}
+  .wins li{display:flex;gap:14px;align-items:flex-start;font-size:16.5px}
+  .wins .n{
+    flex:none;width:34px;height:34px;border-radius:50%;background:var(--hot);color:#fff;
+    font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;
+  }
+  .wins b{display:block;font-weight:600}
+  .wins span{color:rgba(232,242,255,.72);font-size:15px}
+
+  /* ---------- Comparativo ---------- */
+  .compare{margin-top:40px;border-radius:var(--radius);overflow:hidden;border:1.5px solid var(--line-light);background:#fff}
+  .c-row{display:grid;grid-template-columns:1.1fr 1fr 1fr}
+  .c-row > div{padding:16px 18px;border-top:1px solid var(--line-light);font-size:15.5px}
+  .c-row:first-child > div{border-top:0}
+  .c-head > div{font-weight:700;font-size:15px;padding-top:20px;padding-bottom:20px}
+  .c-row.c-head .resina{background:var(--hot);color:#fff}
+  .c-row .resina{background:var(--blush-soft);font-weight:600}
+  .c-row .label{color:var(--ink-soft);font-weight:500}
+  .c-row .porc{color:var(--ink-soft)}
+  .ok{display:inline-flex;align-items:center;gap:8px}
+  .ok svg{width:18px;height:18px;color:var(--hot);flex:none}
+
+  /* ---------- Processo ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;counter-reset:s}
+  .step{
+    position:relative;background:#fff;border:1.5px solid var(--line-light);border-radius:var(--radius);padding:26px 22px;
+  }
+  .step::before{
+    counter-increment:s;content:counter(s);
+    font-family:var(--display);font-size:64px;line-height:1;color:var(--blush);display:block;margin-bottom:6px;
+  }
+  .step h3{font-size:18.5px;font-weight:600;margin-bottom:6px}
+  .step p{font-size:15px;color:var(--ink-soft)}
+  .step.hot{background:var(--plum-900);border-color:var(--plum-900);color:#fff}
+  .step.hot::before{color:var(--hot)}
+  .step.hot p{color:rgba(232,242,255,.75)}
+
+  /* ---------- Doutor ---------- */
+  .doc{background:var(--blush-soft)}
+  .doc-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+  .doc-photo{
+    position:relative;aspect-ratio:4/5;border-radius:30px;overflow:hidden;
+    background:linear-gradient(170deg,var(--plum-700),var(--plum-900));
+    display:flex;align-items:flex-end;justify-content:center;
+  }
+  .doc-photo{align-items:center;background:radial-gradient(circle at 50% 38%,var(--hot),var(--plum-700) 55%,var(--plum-900))}
+  .doc-logo{width:42%;height:auto;margin-bottom:22%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+  .doc-badge{
+    position:absolute;left:16px;right:16px;bottom:16px;
+    background:rgba(255,255,255,.94);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--ink-soft);
+  }
+  .doc-badge b{display:block;color:var(--ink);font-size:16px}
+  .doc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+  .doc-stats div{background:#fff;border-radius:18px;padding:18px 14px;text-align:center;border:1.5px solid var(--line-light)}
+  .doc-stats b{display:block;font-family:var(--display);font-weight:400;font-size:32px;line-height:1.05;color:var(--hot)}
+  .doc-stats span{font-size:13.5px;color:var(--ink-soft)}
+
+  /* ---------- Depoimentos ---------- */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+  .review{background:#fff;border:1.5px solid var(--line-light);border-radius:var(--radius);padding:26px 22px;display:flex;flex-direction:column;gap:14px}
+  .stars{display:flex;gap:3px;color:var(--gold)}
+  .stars svg{width:18px;height:18px}
+  .review q{font-size:16px;line-height:1.6;quotes:none}
+  .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+  .av{width:44px;height:44px;border-radius:50%;flex:none;background:var(--hot);color:#fff;font-family:var(--display);font-size:19px;display:flex;align-items:center;justify-content:center}
+  .who b{display:block;font-size:15px}
+  .who div span{display:block;font-size:13.5px;color:var(--ink-soft)}
+  .disclaimer{font-size:12.5px;color:var(--ink-soft);margin-top:16px;text-align:center;opacity:.8}
+
+  /* ---------- Quiz ---------- */
+  .quiz-sec{
+    background:
+      radial-gradient(560px 380px at 100% 0%, rgba(17,102,238,.42), transparent 65%),
+      var(--plum-900);
+    color:#fff;
+  }
+  .quiz-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .quiz-sec .lead{color:rgba(232,242,255,.78)}
+  .perks{list-style:none;display:grid;gap:10px;margin-top:24px}
+  .perks li{display:flex;gap:10px;align-items:center;font-size:16px}
+  .perks svg{width:20px;height:20px;color:var(--gold);flex:none}
+  .quiz{
+    background:#fff;color:var(--ink);border-radius:28px;padding:26px 22px;
+    box-shadow:0 40px 80px -30px rgba(0,0,0,.65);overflow:hidden;
+  }
+  .q-top{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;font-weight:600;color:var(--ink-soft);margin-bottom:10px}
+  .q-bar{height:8px;border-radius:99px;background:var(--blush-soft);overflow:hidden;margin-bottom:22px}
+  .q-bar i{display:block;height:100%;width:25%;background:var(--hot);border-radius:inherit;transition:width .35s ease}
+  .q-step{display:none}
+  .q-step.on{display:block;animation:qin .35s ease}
+  @keyframes qin{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+  .q-step h3{font-family:var(--display);font-weight:400;font-size:clamp(24px,3.4vw,30px);line-height:1.15;margin-bottom:18px}
+  .opts{display:grid;gap:10px}
+  .opt{
+    display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:12px 16px;
+    border-radius:16px;border:1.5px solid var(--line-light);background:var(--porcelain);
+    font-size:16px;font-weight:500;text-align:left;cursor:pointer;transition:border-color .2s,background .2s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .opt:hover{border-color:var(--hot)}
+  .opt.sel{border-color:var(--hot);background:var(--blush-soft)}
+  .opt .em{flex:none;width:38px;height:38px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;border:1px solid var(--line-light)}
+  .opt .em svg{width:20px;height:20px;color:var(--hot)}
+  .field{display:block;margin-bottom:14px}
+  .field span{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--ink-soft)}
+  .field input{
+    width:100%;min-height:56px;padding:0 16px;border-radius:14px;border:1.5px solid var(--line-light);
+    font:inherit;font-size:17px;background:var(--porcelain);color:var(--ink);
+  }
+  .field input:focus{outline:none;border-color:var(--hot);background:#fff}
+  .field .err{display:none;color:var(--hot-deep);font-size:13.5px;margin-top:6px;font-weight:500}
+  .field.bad .err{display:block}
+  .field.bad input{border-color:var(--hot-deep)}
+  .q-nav{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px}
+  .q-back{background:none;border:0;cursor:pointer;font-size:15px;font-weight:600;color:var(--ink-soft);min-height:44px;padding:0 6px}
+  .q-back[hidden]{display:none}
+  .result{text-align:center}
+  .result .badge-ok{
+    width:72px;height:72px;margin:0 auto 14px;border-radius:50%;background:var(--blush-soft);
+    display:flex;align-items:center;justify-content:center;color:var(--hot);
+  }
+  .result .badge-ok svg{width:36px;height:36px}
+  .result p{color:var(--ink-soft);margin-bottom:20px}
+  .result small{display:block;font-size:13px;color:var(--ink-soft);margin-top:12px}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:780px;margin:36px auto 0}
+  .faq details{background:#fff;border:1.5px solid var(--line-light);border-radius:18px;margin-bottom:10px;overflow:hidden}
+  .faq summary{
+    list-style:none;cursor:pointer;padding:18px 20px;min-height:60px;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:600;font-size:16.5px;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary i{
+    flex:none;width:32px;height:32px;border-radius:50%;background:var(--blush-soft);color:var(--hot);
+    display:flex;align-items:center;justify-content:center;transition:transform .25s,background .2s;font-style:normal;
+  }
+  .faq summary i svg{width:16px;height:16px}
+  .faq details[open] summary i{transform:rotate(45deg);background:var(--hot);color:#fff}
+  .faq details p{padding:0 20px 20px;color:var(--ink-soft);font-size:15.5px}
+
+  /* ---------- CTA final ---------- */
+  .final{
+    text-align:center;color:#fff;
+    background:
+      radial-gradient(600px 360px at 50% 110%, rgba(17,102,238,.5), transparent 70%),
+      var(--plum-950);
+  }
+  .final h2{max-width:780px;margin:0 auto 16px;font-size:clamp(36px,6.4vw,68px)}
+  .final .lead{margin:0 auto 32px;color:rgba(232,242,255,.78)}
+  .final-ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .final small{display:block;margin-top:18px;font-size:13.5px;color:rgba(232,242,255,.6)}
+
+  footer{background:var(--plum-950);color:rgba(232,242,255,.6);font-size:13.5px;padding:28px 0 32px;border-top:1px solid var(--line-dark)}
+  .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .foot b{color:#fff;font-weight:500}
+
+  /* ---------- Barra fixa mobile ---------- */
+  .stick{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(6,11,38,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-top:1px solid var(--line-dark);
+    display:none;gap:10px;transform:translateY(110%);transition:transform .3s ease;
+  }
+  .stick.show{transform:none}
+  .stick .btn{min-height:52px;font-size:15.5px;padding:0 16px}
+  .stick .btn-hot{flex:1}
+  .stick .btn-wa{width:52px;padding:0;flex:none}
+  .stick .btn-wa svg{width:24px;height:24px}
+
+  .wa-fab{
+    position:fixed;right:22px;bottom:22px;z-index:50;width:60px;height:60px;border-radius:50%;
+    background:#25D366;color:#0B2414;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 14px 30px rgba(0,0,0,.35);transition:transform .2s;
+  }
+  .wa-fab:hover{transform:translateY(-3px)}
+  .wa-fab svg{width:30px;height:30px}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- Responsivo ---------- */
+  @media (max-width:960px){
+    .hero-grid,.cases-grid,.doc-grid,.quiz-grid{grid-template-columns:1fr;gap:40px}
+    .pains{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .reviews{grid-template-columns:1fr}
+    .proof-grid{grid-template-columns:1fr 1fr}
+    .proof-item:nth-child(3){border-left:0}
+    .proof-item:nth-child(n+3){border-top:1px solid var(--line-dark)}
+    .doc-photo{max-width:420px;width:100%;margin:0 auto}
+    .gallery{grid-template-columns:1fr 1fr}
+    .gallery .g-cta{grid-column:1 / -1}
+    .sim{max-width:520px;width:100%;margin:0 auto}
+  }
+  @media (max-width:720px){
+    section{padding:68px 0}
+    .hero{padding:40px 0 56px}
+    .hero-ctas .btn{width:100%}
+    .pains{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .pain-result .btn{width:100%}
+    .c-row{grid-template-columns:1fr 1fr}
+    .c-row .label{grid-column:1 / -1;background:var(--porcelain);padding:10px 16px;font-size:13.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+    .c-head .label{display:none}
+    .c-row > div{padding:13px 14px;font-size:15px}
+    .doc-stats b{font-size:26px}
+    .final-ctas .btn{width:100%}
+    .stick{display:flex}
+    .wa-fab{display:none}
+    body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+    .nav .btn{display:none}
+  }
+  @media (max-width:360px){
+    .wrap{padding:0 16px}
+    .chips li{font-size:13px;padding:7px 11px}
+    .proof-item > span,.doc-stats span{font-size:12.5px}
+    .doc-stats{gap:8px}
+    .doc-stats div{padding:14px 8px}
+    .sim{padding:24px 16px 20px}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07a8.1 8.1 0 0 1-2.39-1.47 8.96 8.96 0 0 1-1.65-2.05c-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.3.18-1.42-.08-.12-.28-.2-.57-.35z"/><path fill="currentColor" d="M12 2a10 10 0 0 0-8.65 15.02L2 22l5.1-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.03.8.8-2.95-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.6 4.6 2.4 7.4 10 10-7.6 2.6-9.4 5.4-10 10-.6-4.6-2.4-7.4-10-10 7.6-2.6 9.4-5.4 10-10z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-lr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></symbol>
+  <symbol id="i-shape" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h10c1.5 0 2.5 1.2 2.3 2.7l-1.6 12.6c-.2 1.5-1.4 2.7-2.9 2.7h-5.6c-1.5 0-2.7-1.2-2.9-2.7L4.7 5.7C4.5 4.2 5.5 3 7 3z"/></g></symbol>
+  <symbol id="i-gap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="4" width="7" height="16" rx="3"/><rect x="14.5" y="4" width="7" height="16" rx="3"/></g></symbol>
+  <symbol id="i-all" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.6 4.6 2.4 7.4 10 10-7.6 2.6-9.4 5.4-10 10-.6-4.6-2.4-7.4-10-10 7.6-2.6 9.4-5.4 10-10z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></g></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 22c4 0 7-2.8 7-6.6 0-4.5-4-6.4-4.6-10.4-2.6 1.6-3.8 4-3.6 6.6-1.4-.6-2.3-1.9-2.4-3.4C6.2 10 5 12.6 5 15.4 5 19.2 8 22 12 22z"/></symbol>
+</svg>
+
+<div class="topbar" role="note">
+  <span class="dot" aria-hidden="true"></span><strong>Agenda de avaliações aberta.</strong> Horários limitados por semana.
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#topo" class="brand" aria-label="Barroso Clínica Odontológica, início">
+      <img src="img/logo-simbolo-branco.png" alt="" width="190" height="277">
+      <span><b>Barroso</b><small>Clínica Odontológica</small></span>
+    </a>
+    <a href="#teste" class="btn btn-hot" data-track="nav_cta">Agendar avaliação</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker"><i></i>Facetas em resina</p>
+      <h1>Sorria sem<br>esconder <span class="hl">os dentes.</span></h1>
+      <p class="hero-sub">Cor, formato e espaços corrigidos <b>em poucas sessões</b>, sem desgastar seus dentes. Um sorriso bonito e natural, planejado para o seu rosto.</p>
+      <div class="hero-ctas">
+        <a href="#teste" class="btn btn-hot btn-pulse" data-track="hero_quiz">Quero meu sorriso novo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a href="#" class="btn btn-line js-wa" data-msg="hero" data-track="hero_wa"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+      </div>
+      <ul class="chips" aria-label="Destaques">
+        <li><svg aria-hidden="true"><use href="#i-spark"/></svg>+1.000 pacientes</li>
+        <li><svg aria-hidden="true"><use href="#i-spark"/></svg>Sem desgaste do dente</li>
+        <li><svg aria-hidden="true"><use href="#i-spark"/></svg>Pronto em 1 sessão*</li>
+      </ul>
+    </div>
+
+    <div class="sim" aria-labelledby="simTitle">
+      <span class="sim-tag">Arraste e veja</span>
+      <div class="sim-head">
+        <p id="simTitle">Simulador de sorriso</p>
+        <span class="shade" id="shade" aria-live="polite">A3</span>
+      </div>
+      <svg class="smile" id="smile" viewBox="0 0 320 190" role="img" aria-label="Ilustração de um sorriso que fica mais branco e alinhado conforme o controle é arrastado">
+        <defs>
+          <clipPath id="mouth"><path d="M34 92 Q160 58 286 92 Q160 178 34 92 Z"/></clipPath>
+          <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#E2577F"/><stop offset="1" stop-color="#B8325C"/>
+          </linearGradient>
+          <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M34 92 Q160 58 286 92 Q160 178 34 92 Z" fill="#4A1023"/>
+        <g clip-path="url(#mouth)" id="teeth"></g>
+        <path d="M22 93 Q70 36 132 58 Q160 48 188 58 Q250 36 298 93 Q230 72 160 66 Q90 72 22 93 Z" fill="url(#lip)"/>
+        <path d="M22 93 Q160 186 298 93 Q160 222 22 93 Z" fill="url(#lip)"/>
+        <path d="M110 150 Q160 166 210 150" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <g id="sparkles" fill="#fff">
+          <use href="#i-spark" class="sparkle" x="118" y="70" width="18" height="18"/>
+          <use href="#i-spark" class="sparkle" x="196" y="78" width="12" height="12"/>
+          <use href="#i-spark" class="sparkle" x="262" y="40" width="22" height="22" style="color:#F5C86B"/>
+          <use href="#i-spark" class="sparkle" x="40" y="44" width="14" height="14" style="color:#F5C86B"/>
+        </g>
+      </svg>
+      <label for="simRange" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Arraste para transformar o sorriso</label>
+      <input type="range" min="0" max="100" value="0" class="range" id="simRange" aria-describedby="simScale">
+      <div class="sim-scale" id="simScale"><span>Antes</span><span>Com facetas</span></div>
+      <p class="sim-note">Ilustração. O resultado real é definido na avaliação, caso a caso.</p>
+    </div>
+  </div>
+</section>
+
+<div class="proof" aria-label="Números do consultório">
+  <div class="wrap proof-grid">
+    <div class="proof-item"><b><span class="count" data-to="1000" data-prefix="+">+1.000</span></b><span>pacientes atendidos</span></div>
+    <div class="proof-item"><b><span class="count" data-to="10" data-prefix="+">+10</span> anos</b><span>de experiência</span></div>
+    <div class="proof-item"><b>1 sessão</b><span>na maioria dos casos*</span></div>
+    <div class="proof-item"><b>0 desgaste</b><span>na maioria dos casos*</span></div>
+  </div>
+</div>
+
+<!-- ================= DORES ================= -->
+<section id="dores">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker"><i></i>Toque no que te incomoda</p>
+      <h2>O que você mudaria no seu sorriso?</h2>
+      <p class="lead">Marque tudo que você gostaria de resolver. Cada item abaixo pode ser tratado com facetas em resina.</p>
+    </div>
+    <div class="pains" role="group" aria-label="Queixas sobre o sorriso">
+      <button type="button" class="pain" aria-pressed="false" data-pain="dentes amarelados"><span class="box"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Dentes amarelados ou manchados</button>
+      <button type="button" class="pain" aria-pressed="false" data-pain="espaços entre os dentes"><span class="box"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Espaços entre os dentes</button>
+      <button type="button" class="pain" aria-pressed="false" data-pain="dentes lascados ou gastos"><span class="box"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Dentes lascados ou gastos</button>
+      <button type="button" class="pain" aria-pressed="false" data-pain="formato irregular"><span class="box"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Formato ou tamanho irregular</button>
+      <button type="button" class="pain" aria-pressed="false" data-pain="pequenos desalinhamentos"><span class="box"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Pequenos desalinhamentos</button>
+      <button type="button" class="pain" aria-pressed="false" data-pain="vergonha de sorrir em fotos"><span class="box"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Vergonha de sorrir em fotos</button>
+    </div>
+    <div class="pain-result reveal">
+      <p id="painText">Marque acima e veja o que as facetas podem fazer por você.</p>
+      <a href="#teste" class="btn btn-hot" data-track="pains_cta">Fazer o teste de 30s <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ANTES / DEPOIS ================= -->
+<section class="cases" id="casos">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker"><i></i>Antes e depois</p>
+      <h2>A diferença aparece <span class="hl">no primeiro sorriso.</span></h2>
+    </div>
+    <div class="cases-grid">
+      <div class="ba reveal">
+        <div class="ba-stage" id="ba">
+          <div class="ba-side ba-before">
+            <img src="img/caso1-antes.jpg" alt="Sorriso do paciente antes das facetas: dentes amarelados, manchados e desgastados" width="880" height="660">
+          </div>
+          <div class="ba-side ba-after" id="baAfter">
+            <img src="img/resultado-1.jpg" alt="O mesmo sorriso depois das facetas em resina: dentes brancos, uniformes e alinhados" width="880" height="660">
+          </div>
+          <span class="ba-lbl l">Antes</span>
+          <span class="ba-lbl r">Depois</span>
+          <div class="ba-handle" id="baHandle"><span class="ba-knob"><svg aria-hidden="true"><use href="#i-lr"/></svg></span></div>
+          <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Arraste para comparar antes e depois">
+        </div>
+        <p class="ba-cap">Caso real atendido na clínica. Arraste para comparar. Imagens publicadas com autorização do paciente.</p>
+      </div>
+      <div class="reveal">
+        <p class="lead">Facetas em resina são lâminas finas aplicadas sobre a frente dos dentes, moldadas à mão na cor e no formato ideais para você.</p>
+        <ul class="wins">
+          <li><span class="n">1</span><div><b>Cor uniforme e brilhante</b><span>Adeus manchas e tom amarelado.</span></div></li>
+          <li><span class="n">2</span><div><b>Formato harmonioso</b><span>Dentes proporcionais ao seu rosto e ao seu sorriso.</span></div></li>
+          <li><span class="n">3</span><div><b>Espaços fechados</b><span>Sorriso alinhado, sem aparelho na maioria dos casos leves.</span></div></li>
+        </ul>
+        <div style="margin-top:28px"><a href="#teste" class="btn btn-hot" data-track="cases_cta">Quero esse resultado <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <figure class="reveal"><img src="img/caso1-depois.jpg" alt="Vista lateral do sorriso com facetas em resina, dentes brancos e com formato natural" width="880" height="660" loading="lazy"><figcaption>Mesmo caso, vista lateral</figcaption></figure>
+      <figure class="reveal"><img src="img/resultado-2.jpg" alt="Sorriso masculino com facetas em resina, dentes brancos e simétricos" width="880" height="660" loading="lazy"><figcaption>Resultado real</figcaption></figure>
+      <figure class="g-cta reveal"><p>O próximo sorriso pode ser o seu.</p><a href="#teste" class="btn" data-track="gallery_cta">Fazer o teste de 30s</a></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPARATIVO ================= -->
+<section id="resina">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker"><i></i>Resina ou porcelana?</p>
+      <h2>Por que tanta gente escolhe a resina.</h2>
+      <p class="lead">As duas técnicas têm indicação. A resina costuma ser o caminho mais rápido, conservador e acessível para transformar o sorriso.</p>
+    </div>
+    <div class="compare reveal" role="table" aria-label="Comparativo entre facetas em resina e em porcelana">
+      <div class="c-row c-head" role="row"><div class="label" role="columnheader">Critério</div><div class="resina" role="columnheader">Resina</div><div class="porc" role="columnheader">Porcelana</div></div>
+      <div class="c-row" role="row"><div class="label" role="rowheader">Desgaste do dente</div><div class="resina" role="cell"><span class="ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Mínimo ou nenhum</span></div><div class="porc" role="cell">Geralmente necessário</div></div>
+      <div class="c-row" role="row"><div class="label" role="rowheader">Tempo até ficar pronto</div><div class="resina" role="cell"><span class="ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Em geral 1 sessão</span></div><div class="porc" role="cell">2 ou mais, com laboratório</div></div>
+      <div class="c-row" role="row"><div class="label" role="rowheader">Reversível</div><div class="resina" role="cell"><span class="ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Sim, na maioria dos casos</span></div><div class="porc" role="cell">Não</div></div>
+      <div class="c-row" role="row"><div class="label" role="rowheader">Ajustes e reparos</div><div class="resina" role="cell"><span class="ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Feitos no consultório</span></div><div class="porc" role="cell">Exigem nova peça</div></div>
+      <div class="c-row" role="row"><div class="label" role="rowheader">Investimento</div><div class="resina" role="cell"><span class="ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Mais acessível</span></div><div class="porc" role="cell">Mais alto</div></div>
+      <div class="c-row" role="row"><div class="label" role="rowheader">Durabilidade média</div><div class="resina" role="cell">5 a 8 anos, com manutenção</div><div class="porc" role="cell">10 anos ou mais</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESSO ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker"><i></i>Como funciona</p>
+      <h2>Do primeiro contato ao sorriso pronto.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Você chama no WhatsApp</h3><p>A equipe tira suas dúvidas e marca o melhor horário para você.</p></div>
+      <div class="step reveal"><h3>Avaliação</h3><p>O Dr. Eval examina, entende o que você quer e apresenta o plano com valor fechado.</p></div>
+      <div class="step reveal"><h3>Planejamento</h3><p>Cor, formato e proporção estudados para combinar com o seu rosto.</p></div>
+      <div class="step hot reveal"><h3>Sorriso novo</h3><p>Aplicação das facetas, na maioria dos casos em uma única sessão.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOUTOR ================= -->
+<section class="doc">
+  <div class="wrap doc-grid">
+    <div class="doc-photo reveal" >
+      <!-- Trocar pela foto profissional do Dr. Eval -->
+      <img class="doc-logo" src="img/logo-simbolo-branco.png" alt="" width="190" height="277">
+      <div class="doc-badge"><b>Dr. Eval Barroso</b>Barroso Clínica Odontológica · CRO 00.000</div>
+    </div>
+    <div class="reveal">
+      <p class="kicker"><i></i>Quem cuida do seu sorriso</p>
+      <h2>Mais de 1.000 sorrisos transformados.</h2>
+      <p class="lead">O Dr. Eval Barroso dedica a carreira à estética do sorriso, com foco em facetas em resina. Cada caso é planejado e executado por ele, do primeiro atendimento ao acompanhamento.</p>
+      <div class="doc-stats">
+        <div><b>+10</b><span>anos de prática</span></div>
+        <div><b>+1.000</b><span>pacientes</span></div>
+        <div><b>100%</b><span>plano individual</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section id="depoimentos">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker"><i></i>Quem já fez</p>
+      <h2>Pacientes que voltaram a sorrir.</h2>
+    </div>
+    <div class="reviews">
+      <article class="review reveal">
+        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <q>Eu escondia a boca em todas as fotos. Hoje sou a primeira a pedir selfie. Ficou tão natural que ninguém percebe que são facetas.</q>
+        <div class="who"><span class="av" aria-hidden="true">M</span><div><b>Mariana S.</b><span>Facetas em resina</span></div></div>
+      </article>
+      <article class="review reveal">
+        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <q>Entrei de manhã e saí à tarde com outro sorriso. O Dr. Eval explicou tudo antes, sem nenhuma surpresa no valor.</q>
+        <div class="who"><span class="av" aria-hidden="true">R</span><div><b>Rafael T.</b><span>Facetas em resina</span></div></div>
+      </article>
+      <article class="review reveal">
+        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <q>Tinha medo de desgastar os dentes. Fiz sem desgaste nenhum e com um resultado que superou o que eu imaginava.</q>
+        <div class="who"><span class="av" aria-hidden="true">C</span><div><b>Camila F.</b><span>Facetas em resina</span></div></div>
+      </article>
+    </div>
+    <p class="disclaimer">Depoimentos ilustrativos do protótipo. Serão substituídos por avaliações reais de pacientes.</p>
+  </div>
+</section>
+
+<!-- ================= QUIZ ================= -->
+<section class="quiz-sec" id="teste">
+  <div class="wrap quiz-grid">
+    <div class="reveal">
+      <p class="kicker" style="color:var(--gold)"><i></i>Teste de 30 segundos</p>
+      <h2>Descubra se a faceta em resina <span class="hl">é para você.</span></h2>
+      <p class="lead">Responda 4 perguntas rápidas. No fim, você fala direto com a equipe do Dr. Eval pelo WhatsApp, já com o seu caso resumido.</p>
+      <ul class="perks">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Sem cadastro e sem compromisso</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Resposta rápida em horário comercial</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Valor fechado apresentado na avaliação</li>
+      </ul>
+    </div>
+
+    <div class="quiz reveal" id="quiz">
+      <div class="q-top"><span id="qCount">Pergunta 1 de 4</span><span id="qPct">25%</span></div>
+      <div class="q-bar" aria-hidden="true"><i id="qBar"></i></div>
+
+      <div class="q-step on" data-step="1">
+        <h3>O que mais te incomoda no seu sorriso?</h3>
+        <div class="opts" data-key="queixa">
+          <button type="button" class="opt" data-val="a cor dos dentes"><span class="em"><svg><use href="#i-sun"/></svg></span>A cor dos dentes</button>
+          <button type="button" class="opt" data-val="o formato ou tamanho"><span class="em"><svg><use href="#i-shape"/></svg></span>O formato ou tamanho</button>
+          <button type="button" class="opt" data-val="espaços entre os dentes"><span class="em"><svg><use href="#i-gap"/></svg></span>Espaços entre os dentes</button>
+          <button type="button" class="opt" data-val="um pouco de tudo"><span class="em"><svg><use href="#i-all"/></svg></span>Um pouco de tudo</button>
+        </div>
+      </div>
+
+      <div class="q-step" data-step="2">
+        <h3>Quais dentes você quer transformar?</h3>
+        <div class="opts" data-key="dentes">
+          <button type="button" class="opt" data-val="só os da frente"><span class="em"><svg><use href="#i-shape"/></svg></span>Só os da frente</button>
+          <button type="button" class="opt" data-val="o sorriso completo"><span class="em"><svg><use href="#i-spark"/></svg></span>O sorriso completo</button>
+          <button type="button" class="opt" data-val="ainda não sei"><span class="em"><svg><use href="#i-search"/></svg></span>Ainda não sei, quero orientação</button>
+        </div>
+      </div>
+
+      <div class="q-step" data-step="3">
+        <h3>Quando você gostaria de começar?</h3>
+        <div class="opts" data-key="quando">
+          <button type="button" class="opt" data-val="o quanto antes"><span class="em"><svg><use href="#i-fire"/></svg></span>O quanto antes</button>
+          <button type="button" class="opt" data-val="nos próximos 30 dias"><span class="em"><svg><use href="#i-cal"/></svg></span>Nos próximos 30 dias</button>
+          <button type="button" class="opt" data-val="ainda estou pesquisando"><span class="em"><svg><use href="#i-search"/></svg></span>Ainda estou pesquisando</button>
+        </div>
+      </div>
+
+      <div class="q-step" data-step="4">
+        <h3>Para finalizar, como podemos te chamar?</h3>
+        <label class="field" id="fName">
+          <span>Seu nome</span>
+          <input type="text" id="qName" autocomplete="given-name" placeholder="Ex.: Ana" maxlength="40" enterkeyhint="done">
+          <em class="err">Digite seu nome para continuar.</em>
+        </label>
+        <div class="opts" data-key="periodo" style="grid-template-columns:repeat(3,1fr)">
+          <button type="button" class="opt" data-val="manhã" style="justify-content:center;padding:10px">Manhã</button>
+          <button type="button" class="opt" data-val="tarde" style="justify-content:center;padding:10px">Tarde</button>
+          <button type="button" class="opt" data-val="noite" style="justify-content:center;padding:10px">Noite</button>
+        </div>
+        <p style="font-size:13.5px;color:var(--ink-soft);margin-top:8px">Melhor período para atendimento (opcional)</p>
+        <button type="button" class="btn btn-hot btn-block" id="qFinish" style="margin-top:18px">Ver meu resultado <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+
+      <div class="q-step result" data-step="5" aria-live="polite">
+        <div class="badge-ok"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h3 id="rTitle">Seu perfil é ideal para uma avaliação.</h3>
+        <p id="rText">Pelo que você contou, as facetas em resina podem resolver o que te incomoda. O próximo passo é a avaliação com o Dr. Eval.</p>
+        <a href="#" class="btn btn-wa btn-block btn-pulse js-wa-quiz" data-track="quiz_wa" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
+        <small>Sua mensagem já vai pronta com as respostas.</small>
+      </div>
+
+      <div class="q-nav">
+        <button type="button" class="q-back" id="qBack" hidden>← Voltar</button>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="duvidas">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <p class="kicker" style="justify-content:center"><i></i>Dúvidas frequentes</p>
+      <h2>Tudo que você quer saber antes.</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Quanto custa a faceta em resina?<i><svg><use href="#i-plus"/></svg></i></summary><p>O valor depende de quantos dentes serão tratados e do planejamento do seu caso. Na avaliação você recebe o orçamento fechado, com as formas de pagamento, antes de qualquer procedimento.</p></details>
+      <details class="reveal"><summary>Facetas em resina estragam os dentes?<i><svg><use href="#i-plus"/></svg></i></summary><p>Não. A técnica é conservadora e, na maioria dos casos, não exige nenhum desgaste. A resina é aplicada sobre o esmalte, o que torna o procedimento reversível.</p></details>
+      <details class="reveal"><summary>Dói?<i><svg><use href="#i-plus"/></svg></i></summary><p>Na grande maioria dos casos o procedimento é indolor e dispensa até anestesia, justamente por preservar o dente.</p></details>
+      <details class="reveal"><summary>Fica com cara de dente falso?<i><svg><use href="#i-plus"/></svg></i></summary><p>Não. A resina é aplicada em camadas para imitar a translucidez do dente natural, e cor e formato são escolhidos para combinar com o seu rosto.</p></details>
+      <details class="reveal"><summary>Quanto tempo duram?<i><svg><use href="#i-plus"/></svg></i></summary><p>Com cuidados e retornos periódicos, duram em média de 5 a 8 anos. Polimentos e pequenos reparos são feitos no próprio consultório.</p></details>
+      <details class="reveal"><summary>Em quantas sessões fica pronto?<i><svg><use href="#i-plus"/></svg></i></summary><p>Depois da avaliação e do planejamento, a maioria dos casos é concluída em uma única sessão. Casos mais extensos podem pedir mais de uma.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="final">
+  <div class="wrap reveal">
+    <h2>Seu sorriso novo começa com <span class="hl">uma mensagem.</span></h2>
+    <p class="lead">Chame a equipe do Dr. Eval Barroso e garanta seu horário de avaliação.</p>
+    <div class="final-ctas">
+      <a href="#" class="btn btn-wa btn-pulse js-wa" data-msg="final" data-track="final_wa"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
+      <a href="#teste" class="btn btn-line" data-track="final_quiz">Fazer o teste antes</a>
+    </div>
+    <small>*Na maioria dos casos. A indicação e o número de sessões são definidos na avaliação clínica.</small>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>Barroso Clínica Odontológica</b> · Responsável técnico: Dr. Eval Barroso · CRO 00.000 (a confirmar)</span>
+    <span>© 2026 · Desenvolvido por Digihook</span>
+  </div>
+</footer>
+
+<div class="stick" id="stick">
+  <a href="#teste" class="btn btn-hot" data-track="sticky_quiz">Quero meu sorriso novo</a>
+  <a href="#" class="btn btn-wa js-wa" data-msg="sticky" data-track="sticky_wa" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+<a href="#" class="wa-fab js-wa" data-msg="fab" data-track="fab_wa" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<script>
+(() => {
+  /* ===== Configuração: trocar pelo número real (DDI + DDD + número) ===== */
+  const WA_NUMBER = '5500000000000';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const waLink = msg => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+  const track = (name, data = {}) => {
+    (window.dataLayer = window.dataLayer || []).push({ event: name, ...data });
+    if (typeof window.fbq === 'function' && /wa|quiz_done/.test(name)) window.fbq('track', 'Lead', { content_name: name });
+    if (typeof window.gtag === 'function') window.gtag('event', name, data);
+  };
+
+  /* ===== Links de WhatsApp ===== */
+  const pains = new Set();
+  const baseMsg = () => {
+    let m = 'Olá! Vi a página das facetas em resina e quero agendar uma avaliação com o Dr. Eval.';
+    if (pains.size) m += ` O que me incomoda: ${[...pains].join(', ')}.`;
+    return m;
+  };
+  document.querySelectorAll('.js-wa').forEach(a => {
+    a.target = '_blank'; a.rel = 'noopener';
+    a.href = waLink(baseMsg());
+    a.addEventListener('click', () => { a.href = waLink(baseMsg()); });
+  });
+  document.querySelectorAll('[data-track]').forEach(el =>
+    el.addEventListener('click', () => track(el.dataset.track)));
+
+  /* ===== Simulador de sorriso ===== */
+  const NS = 'http://www.w3.org/2000/svg';
+  const teethG = document.getElementById('teeth');
+  // x, largura, altura, rotação antes, deslocamento y antes, deslocamento x antes (espaços)
+  const T = [
+    [40, 22, 40, -5, 6, -4], [64, 26, 48, 6, 3, -3], [92, 28, 54, -4, 5, -5], [122, 36, 62, 5, -1, -5],
+    [162, 36, 62, -3, 2, 5], [200, 28, 54, 6, 4, 5], [230, 26, 48, -6, 3, 3], [258, 22, 40, 4, 6, 4]
+  ];
+  const chipped = 3;
+  const teeth = T.map(([x, w, h], i) => {
+    const g = document.createElementNS(NS, 'g');
+    const r = document.createElementNS(NS, 'rect');
+    r.setAttribute('x', x); r.setAttribute('y', 60); r.setAttribute('width', w); r.setAttribute('height', h); r.setAttribute('rx', 9);
+    const s = document.createElementNS(NS, 'rect');
+    s.setAttribute('x', x + w * .2); s.setAttribute('y', 72); s.setAttribute('width', w * .22); s.setAttribute('height', h * .45);
+    s.setAttribute('rx', 4); s.setAttribute('fill', 'url(#shine)');
+    g.append(r, s); teethG.append(g);
+    return { g, r, s, x, w, h, i };
+  });
+  const lower = document.createElementNS(NS, 'path');
+  lower.setAttribute('d', 'M70 160 Q160 120 250 160 L250 190 L70 190 Z');
+  lower.setAttribute('fill', '#3A0C1B'); teethG.prepend(lower);
+
+  const mix = (a, b, t) => a + (b - a) * t;
+  const c1 = [214, 178, 104], c2 = [255, 255, 255];
+  const shades = ['A4', 'A3.5', 'A3', 'A2', 'A1', 'B1', 'BL3', 'BL2', 'BL1'];
+  const shadeEl = document.getElementById('shade');
+  const sparks = document.querySelectorAll('.sparkle');
+  const range = document.getElementById('simRange');
+  let first = true;
+
+  function setSmile(v) {
+    const t = v / 100;
+    const e = t * t * (3 - 2 * t);
+    const col = `rgb(${c1.map((c, k) => Math.round(mix(c, c2[k], e))).join(',')})`;
+    teeth.forEach(o => {
+      const [, , , rot, dy, dx] = T[o.i];
+      const k = 1 - e;
+      const cx = o.x + o.w / 2;
+      o.g.setAttribute('transform', `translate(${dx * k} ${dy * k}) rotate(${rot * k} ${cx} 90)`);
+      o.r.setAttribute('fill', col);
+      o.r.setAttribute('height', o.i === chipped ? o.h - 12 * k : o.h);
+      o.s.setAttribute('opacity', (e * .9).toFixed(2));
+    });
+    sparks.forEach((s, i) => { s.style.opacity = Math.max(0, (e - .65 - i * .05) * 3.2).toFixed(2); });
+    shadeEl.textContent = shades[Math.min(shades.length - 1, Math.round(t * (shades.length - 1)))];
+    range.setAttribute('aria-valuetext', `Tom ${shadeEl.textContent}`);
+  }
+  range.addEventListener('input', () => {
+    setSmile(+range.value);
+    if (first) { first = false; track('sim_interact'); }
+  });
+  setSmile(0);
+
+  // Demonstração automática quando o simulador aparece
+  if (!reduce && 'IntersectionObserver' in window) {
+    const simIO = new IntersectionObserver(([en]) => {
+      if (!en.isIntersecting) return;
+      simIO.disconnect();
+      const seq = [[0, 0], [1400, 100], [2600, 100], [3600, 30]];
+      let start = null;
+      const step = ts => {
+        if (!first) return;
+        if (start === null) start = ts;
+        const el = ts - start;
+        let a = seq[0], b = seq[seq.length - 1];
+        for (let i = 0; i < seq.length - 1; i++) if (el >= seq[i][0] && el <= seq[i + 1][0]) { a = seq[i]; b = seq[i + 1]; break; }
+        const p = b[0] === a[0] ? 1 : Math.min(1, (el - a[0]) / (b[0] - a[0]));
+        const v = mix(a[1], b[1], p * p * (3 - 2 * p));
+        range.value = el >= seq[seq.length - 1][0] ? seq[seq.length - 1][1] : v;
+        setSmile(+range.value);
+        if (el < seq[seq.length - 1][0]) requestAnimationFrame(step);
+      };
+      setTimeout(() => requestAnimationFrame(step), 500);
+    }, { threshold: .5 });
+    simIO.observe(range);
+  }
+
+  /* ===== Dores ===== */
+  const painText = document.getElementById('painText');
+  document.querySelectorAll('.pain').forEach(b => b.addEventListener('click', () => {
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    b.setAttribute('aria-pressed', on);
+    on ? pains.add(b.dataset.pain) : pains.delete(b.dataset.pain);
+    const n = pains.size;
+    painText.innerHTML = n === 0
+      ? 'Marque acima e veja o que as facetas podem fazer por você.'
+      : `Você marcou <b>${n} ${n === 1 ? 'item' : 'itens'}</b>. ${n === 1 ? 'Ele pode' : 'Todos podem'} ser tratados com facetas em resina, muitas vezes em uma única sessão.`;
+  }));
+
+  /* ===== Antes / depois ===== */
+  const baRange = document.getElementById('baRange');
+  const baAfter = document.getElementById('baAfter');
+  const baHandle = document.getElementById('baHandle');
+  const setBA = v => { baAfter.style.clipPath = `inset(0 0 0 ${v}%)`; baHandle.style.left = v + '%'; };
+  baRange.addEventListener('input', () => setBA(baRange.value));
+  const ba = document.getElementById('ba');
+  let baDrag = false;
+  const baPos = e => {
+    const r = ba.getBoundingClientRect();
+    const v = Math.max(3, Math.min(97, ((e.clientX - r.left) / r.width) * 100));
+    baRange.value = v; setBA(v);
+  };
+  ba.addEventListener('pointerdown', e => { baDrag = true; baPos(e); });
+  ba.addEventListener('pointermove', e => { if (baDrag) baPos(e); });
+  addEventListener('pointerup', () => { baDrag = false; });
+
+  /* ===== Quiz ===== */
+  const quiz = document.getElementById('quiz');
+  const steps = [...quiz.querySelectorAll('.q-step')];
+  const bar = document.getElementById('qBar');
+  const qCount = document.getElementById('qCount');
+  const qPct = document.getElementById('qPct');
+  const back = document.getElementById('qBack');
+  const answers = {};
+  let cur = 1, started = false;
+
+  function go(n) {
+    cur = n;
+    steps.forEach(s => s.classList.toggle('on', +s.dataset.step === n));
+    const done = n > 4;
+    bar.style.width = (done ? 100 : n * 25) + '%';
+    qCount.textContent = done ? 'Pronto!' : `Pergunta ${n} de 4`;
+    qPct.textContent = (done ? 100 : n * 25) + '%';
+    back.hidden = n === 1 || done;
+    const top = quiz.getBoundingClientRect().top;
+    if (top < 60) quiz.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  }
+  quiz.querySelectorAll('.opts').forEach(group => {
+    group.addEventListener('click', e => {
+      const b = e.target.closest('.opt'); if (!b) return;
+      group.querySelectorAll('.opt').forEach(o => o.classList.toggle('sel', o === b));
+      answers[group.dataset.key] = b.dataset.val;
+      if (!started) { started = true; track('quiz_start'); }
+      if (group.dataset.key !== 'periodo') setTimeout(() => go(cur + 1), 260);
+    });
+  });
+  back.addEventListener('click', () => go(Math.max(1, cur - 1)));
+
+  const nameIn = document.getElementById('qName');
+  const fName = document.getElementById('fName');
+  nameIn.addEventListener('input', () => fName.classList.remove('bad'));
+  nameIn.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); finish(); } });
+  document.getElementById('qFinish').addEventListener('click', finish);
+
+  function finish() {
+    const name = nameIn.value.trim().replace(/\s+/g, ' ');
+    if (name.length < 2) { fName.classList.add('bad'); nameIn.focus(); return; }
+    answers.nome = name;
+    const first = name.split(' ')[0];
+    const pesquisando = answers.quando === 'ainda estou pesquisando';
+    document.getElementById('rTitle').textContent = `${first}, seu perfil é ideal para uma avaliação.`;
+    document.getElementById('rText').textContent = pesquisando
+      ? 'Pelo que você contou, as facetas em resina podem resolver o que te incomoda. Na avaliação você tira todas as dúvidas e recebe o plano com valor fechado, sem compromisso.'
+      : 'Pelo que você contou, as facetas em resina podem resolver o que te incomoda. Garanta seu horário de avaliação com o Dr. Eval enquanto há vagas nesta semana.';
+    let msg = `Olá! Sou ${name} e fiz o teste no site.\n\n` +
+      `• O que me incomoda: ${answers.queixa || '-'}\n` +
+      `• Quero transformar: ${answers.dentes || '-'}\n` +
+      `• Quero começar: ${answers.quando || '-'}`;
+    if (answers.periodo) msg += `\n• Melhor período: ${answers.periodo}`;
+    if (pains.size) msg += `\n• Também marquei: ${[...pains].join(', ')}`;
+    msg += '\n\nGostaria de agendar minha avaliação com o Dr. Eval.';
+    document.querySelector('.js-wa-quiz').href = waLink(msg);
+    track('quiz_done', { queixa: answers.queixa, dentes: answers.dentes, quando: answers.quando });
+    nameIn.blur();
+    go(5);
+  }
+
+  /* ===== Barra fixa mobile ===== */
+  const stick = document.getElementById('stick');
+  const hero = document.querySelector('.hero');
+  const quizSec = document.getElementById('teste');
+  let heroOut = false, quizIn = false;
+  const upd = () => stick.classList.toggle('show', heroOut && !quizIn);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { heroOut = !e.isIntersecting; upd(); }, { threshold: 0 }).observe(hero);
+    new IntersectionObserver(([e]) => { quizIn = e.isIntersecting; upd(); }, { threshold: .25 }).observe(quizSec);
+  } else stick.classList.add('show');
+
+  /* ===== Revelação e contadores ===== */
+  const reveals = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) reveals.forEach(el => el.classList.add('in'));
+  else {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => io.observe(el));
+  }
+  const fmt = n => n.toLocaleString('pt-BR');
+  if (!reduce && 'IntersectionObserver' in window) {
+    const cio = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      cio.unobserve(e.target);
+      const el = e.target, to = +el.dataset.to, pre = el.dataset.prefix || '';
+      const t0 = performance.now();
+      const tick = now => {
+        const p = Math.min(1, (now - t0) / 1300);
+        el.textContent = pre + fmt(Math.round(to * (1 - Math.pow(1 - p, 3))));
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }), { threshold: .6 });
+    document.querySelectorAll('.count').forEach(el => cio.observe(el));
+  }
+})();
+</script>
+</body>
+</html>
