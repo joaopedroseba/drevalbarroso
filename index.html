@@ -290,8 +290,11 @@
     background:linear-gradient(170deg,var(--plum-700),var(--plum-900));
     display:flex;align-items:flex-end;justify-content:center;
   }
-  .doc-photo{align-items:center;background:radial-gradient(circle at 50% 38%,var(--hot),var(--plum-700) 55%,var(--plum-900))}
-  .doc-logo{width:42%;height:auto;margin-bottom:22%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+  .doc-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+  .doc-badge{z-index:1}
+  .hero-doc{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:14.5px;color:rgba(232,242,255,.8)}
+  .hero-doc img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--sky);flex:none}
+  .hero-doc b{display:block;color:#fff;font-weight:600}
   .doc-badge{
     position:absolute;left:16px;right:16px;bottom:16px;
     background:rgba(255,255,255,.94);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--ink-soft);
@@ -523,6 +526,7 @@
         <li><svg aria-hidden="true"><use href="#i-spark"/></svg>Sem desgaste do dente</li>
         <li><svg aria-hidden="true"><use href="#i-spark"/></svg>Pronto em 1 sessão*</li>
       </ul>
+      <div class="hero-doc"><img src="img/dr-eval-avatar.jpg" alt="" width="160" height="160"><span><b>Dr. Eval Barroso</b>Cada caso planejado e feito por ele</span></div>
     </div>
 
     <div class="sim" aria-labelledby="simTitle">
@@ -674,9 +678,9 @@
 <!-- ================= DOUTOR ================= -->
 <section class="doc">
   <div class="wrap doc-grid">
-    <div class="doc-photo reveal" >
+    <div class="doc-photo reveal">
       <!-- Trocar pela foto profissional do Dr. Eval -->
-      <img class="doc-logo" src="img/logo-simbolo-branco.png" alt="" width="190" height="277">
+      <img class="doc-img" src="img/dr-eval.jpg" alt="Dr. Eval Barroso, cirurgião-dentista, sorrindo com jaleco azul" width="764" height="928" loading="lazy">
       <div class="doc-badge"><b>Dr. Eval Barroso</b>Barroso Clínica Odontológica · CRO 00.000</div>
     </div>
     <div class="reveal">
